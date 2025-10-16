@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>拜山轨迹记录</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	
+	<!-- 权限说明 -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>需要访问您的位置来记录拜山轨迹</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>需要持续访问位置以便在后台记录轨迹，即使在屏幕关闭时也能准确记录您的行走路径</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>需要持续访问位置以便在后台记录轨迹</string>
+	<key>NSCameraUsageDescription</key>
+	<string>需要访问相机来拍摄标记点照片</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>需要访问相册来保存照片</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>需要访问相册来保存照片</string>
+	<key>NSMotionUsageDescription</key>
+	<string>需要访问运动数据来优化轨迹记录</string>
+	
+	<!-- 后台模式 -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>fetch</string>
+	</array>
+	
+	<!-- 支持的设备方向 -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	
+	<!-- 高德地图API Key -->
+	<key>AMapApiKey</key>
+	<string>请替换为你的高德地图iOS API Key</string>
+</dict>
+</plist>
+

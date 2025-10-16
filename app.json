@@ -1,0 +1,48 @@
+{
+  "name": "BaiShangTracker",
+  "displayName": "拜山导航",
+  "expo": {
+    "name": "拜山导航",
+    "slug": "baishang-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "permissions": [
+      "ACCESS_FINE_LOCATION",
+      "ACCESS_COARSE_LOCATION",
+      "ACCESS_BACKGROUND_LOCATION",
+      "CAMERA",
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE"
+    ],
+    "android": {
+      "package": "com.baishangtracker",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.baishangtracker",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "需要访问您的位置来记录拜山轨迹",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "需要持续访问位置以便在后台记录轨迹",
+        "NSCameraUsageDescription": "需要访问相机来拍摄标记点照片",
+        "NSPhotoLibraryUsageDescription": "需要访问相册来保存照片"
+      }
+    }
+  }
+}
+
+
